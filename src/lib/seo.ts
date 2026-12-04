@@ -13,12 +13,12 @@ export const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:30
 const DEFAULT_OG_IMAGE = "/assets/og-image.png";
 
 export type BuildSeoMetadataProps = {
-  readonly title?: string;
-  readonly description?: string;
-  readonly path: string;
-  readonly image?: string;
-  readonly icons?: Metadata["icons"];
-  readonly noIndex?: boolean;
+  title?: string;
+  description?: string;
+  path: string;
+  image?: string;
+  icons?: Metadata["icons"];
+  noIndex?: boolean;
 };
 
 export function buildSeoMetadata({

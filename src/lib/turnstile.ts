@@ -1,7 +1,7 @@
 const VERIFY_URL = "https://challenges.cloudflare.com/turnstile/v0/siteverify";
 
 type TurnstileVerifyResponse = {
-  readonly success: boolean;
+  success: boolean;
 };
 
 export async function verifyTurnstileToken(token: string): Promise<boolean> {

@@ -53,10 +53,48 @@ export default function PrivacyPolicyPage() {
             When you submit an appointment request through this website, we collect: your name,
             email address, and phone number (required), and, where provided, your vehicle
             registration, postcode, a description of the work needed, your preferred urgency, and
-            service type. We do not use cookies or any advertising or analytics tracking on this
-            website. The appointment form uses Cloudflare Turnstile solely to check you&apos;re not
+            service type. The appointment form uses Cloudflare Turnstile solely to check you&apos;re not
             a bot before we accept a submission; it does not track you or use your data for
             advertising.
+          </p>
+
+          <h2 id="cookies" className={sectionHeadingClasses}>
+            Cookies and analytics
+          </h2>
+          <p className={paragraphClasses}>
+            This website sets one strictly necessary cookie, <code>cc_cookie</code>, to remember
+            your cookie choice. It does not set any other cookies or run any analytics, advertising
+            or remarketing tags unless you choose to accept them. The first time you visit, a banner asks whether
+            you accept; if you reject or ignore it, nothing else is loaded. You can accept analytics and
+            advertising separately under &ldquo;Manage preferences&rdquo;. If you accept either, we
+            load Google
+            Tag Manager, a service provided by Google, which in turn runs the analytics,
+            advertising and remarketing tags we configure in it.
+          </p>
+          <p className={paragraphClasses}>
+            These tags may set cookies in your browser and send information about how you use the
+            site (such as the pages you visit and the device and browser you use) to Google and
+            its advertising services, which may process it in the United States. We use this to
+            measure how the site is used, to measure the effectiveness of our advertising, and to
+            show you our ads on other websites after you have visited this one (remarketing).
+            Advertising partners may combine this with other information they hold about you. You
+            can also manage personalised advertising through your{" "}
+            <a
+              href="https://adssettings.google.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline hover:text-brand-text"
+            >
+              Google Ads settings
+              <span className="sr-only"> (opens in a new tab)</span>
+            </a>
+            .
+          </p>
+          <p className={paragraphClasses}>
+            We rely on your consent for this. You can change your mind at any time using the
+            &ldquo;Cookie settings&rdquo; link in the footer of any page. Withdrawing
+            consent after previously accepting reloads the page without the tags and removes
+            Google&apos;s cookies from this site.
           </p>
 
           <h2 className={sectionHeadingClasses}>Why we collect it</h2>
@@ -76,8 +114,10 @@ export default function PrivacyPolicyPage() {
           <p className={paragraphClasses}>
             Appointment requests are delivered to our business inbox by email using Resend, a
             third-party email delivery provider based in the United States. The form also uses
-            Cloudflare Turnstile to check submissions aren&apos;t from bots. We do not sell your
-            information, and we do not share it with any other third party or use it for marketing
+            Cloudflare Turnstile to check submissions aren&apos;t from bots. If you accept
+            analytics and advertising cookies, Google also receives usage information as
+            described above. We do not
+            sell your information, and we do not share it with any other third party or use it for marketing
             without your separate consent.
           </p>
 

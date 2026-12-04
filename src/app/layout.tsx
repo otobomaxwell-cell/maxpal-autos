@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { Oswald } from "next/font/google";
+import { ConsentManager } from "@/components/ConsentManager";
 import { LocalBusinessSchema } from "@/components/LocalBusinessSchema";
+import { gtmId } from "@/lib/gtm";
 import { BASE_URL, buildSeoMetadata } from "@/lib/seo";
 import "./globals.css";
 
@@ -25,6 +27,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body className="font-sans pb-16.5 sm:pb-0">
         <LocalBusinessSchema />
         {children}
+        <ConsentManager gtmId={gtmId} />
       </body>
     </html>
   );

@@ -1,11 +1,11 @@
 import type { ReactNode, SVGProps } from "react";
 
 export type IconProps = {
-  readonly className?: string;
+  className?: string;
 };
 
 type StrokeIconProps = IconProps & {
-  readonly children: ReactNode;
+  children: ReactNode;
 };
 
 function StrokeIcon({ className, children }: StrokeIconProps) {

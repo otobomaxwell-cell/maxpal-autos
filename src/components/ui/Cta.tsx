@@ -22,16 +22,16 @@ function ctaClasses(variant: CtaVariant, size: CtaSize, className?: string): str
 }
 
 type CtaBaseProps = {
-  readonly variant?: CtaVariant;
-  readonly size?: CtaSize;
-  readonly className?: string;
-  readonly block?: boolean;
-  readonly children: ReactNode;
+  variant?: CtaVariant;
+  size?: CtaSize;
+  className?: string;
+  block?: boolean;
+  children: ReactNode;
 };
 
 export type CtaLinkProps = CtaBaseProps & {
-  readonly href: string;
-  readonly external?: boolean;
+  href: string;
+  external?: boolean;
 };
 
 export function CtaLink({
@@ -61,14 +61,14 @@ export function CtaLink({
 }
 
 export type CtaButtonProps = CtaBaseProps & {
-  readonly type: "submit" | "button";
-  readonly disabled?: boolean;
+  type: "submit" | "button";
+  disabled?: boolean;
   // Visual-disabled without removing the button from the tab order — native
   // `disabled` on a focused element drops focus to <body> when applied,
   // which loses keyboard/AT context mid-submit. Callers doing async work
   // (e.g. a submit handler) should guard re-entrancy themselves and use this
   // instead of `disabled`.
-  readonly ariaDisabled?: boolean;
+  ariaDisabled?: boolean;
 };
 
 export function CtaButton({

@@ -10,12 +10,12 @@ export const DayOfWeek = {
 export type DayOfWeek = (typeof DayOfWeek)[keyof typeof DayOfWeek];
 
 export type BusinessHours = {
-  readonly label: string;
-  readonly value: string;
-  readonly days: readonly DayOfWeek[];
+  label: string;
+  value: string;
+  days: readonly DayOfWeek[];
   // 24h "HH:mm"; omitted when the day has no fixed opening hours (e.g. by-appointment-only).
-  readonly opens?: string;
-  readonly closes?: string;
+  opens?: string;
+  closes?: string;
 };
 
 export const business = {
@@ -57,9 +57,9 @@ export const business = {
 } as const;
 
 export type ServiceCategory = {
-  readonly id: string;
-  readonly title: string;
-  readonly items: readonly string[];
+  id: string;
+  title: string;
+  items: readonly string[];
 };
 
 export const serviceCategories: readonly ServiceCategory[] = [
@@ -108,9 +108,9 @@ export const whyUs: readonly string[] = [
 ];
 
 export type Review = {
-  readonly quote: string;
-  readonly name: string;
-  readonly isPlaceholder?: boolean;
+  quote: string;
+  name: string;
+  isPlaceholder?: boolean;
 };
 
 export const reviews: readonly Review[] = [
@@ -132,8 +132,8 @@ export const reviews: readonly Review[] = [
 ];
 
 export type UrgencyOption = {
-  readonly value: string;
-  readonly label: string;
+  value: string;
+  label: string;
 };
 
 export const urgencyOptions: readonly UrgencyOption[] = [
@@ -144,8 +144,8 @@ export const urgencyOptions: readonly UrgencyOption[] = [
 ];
 
 export type ServiceTypeOption = {
-  readonly value: string;
-  readonly label: string;
+  value: string;
+  label: string;
 };
 
 export const serviceTypeOptions: readonly ServiceTypeOption[] = [

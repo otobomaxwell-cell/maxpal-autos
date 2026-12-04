@@ -26,9 +26,9 @@ const appointmentSchema = z.object({
 });
 
 export type AppointmentActionState =
-  | { readonly status: "idle" }
-  | { readonly status: "success" }
-  | { readonly status: "error"; readonly message: string };
+  | { status: "idle" }
+  | { status: "success" }
+  | { status: "error"; message: string };
 
 function singleLine(value: string): string {
   return value.replace(/[\r\n]+/g, " ").trim();
