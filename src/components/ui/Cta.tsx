@@ -4,99 +4,99 @@ export type CtaVariant = "primary" | "outline" | "dark";
 export type CtaSize = "default" | "sm";
 
 const base =
-  "inline-flex items-center gap-2.5 font-display font-bold uppercase tracking-wide rounded-[3px] transition-colors duration-150 focus-halo";
+	"inline-flex items-center gap-2.5 font-display font-bold uppercase tracking-wide rounded-[3px] transition-colors duration-150 focus-halo";
 
 const variantClasses: Record<CtaVariant, string> = {
-  primary: "bg-brand text-brand-ink hover:bg-brand-deep",
-  outline: "bg-transparent border-2 border-current hover:bg-brand/10",
-  dark: "bg-dark text-dark-ink hover:bg-black",
+	primary: "bg-brand text-brand-ink hover:bg-brand-deep",
+	outline: "bg-transparent border-2 border-current hover:bg-brand/10",
+	dark: "bg-dark text-dark-ink hover:bg-black",
 };
 
 const sizeClasses: Record<CtaSize, string> = {
-  default: "text-[0.9375rem] px-7 py-4",
-  sm: "text-[0.8125rem] px-4.5 py-2.5",
+	default: "text-[0.9375rem] px-7 py-4",
+	sm: "text-[0.8125rem] px-4.5 py-2.5",
 };
 
 function ctaClasses(variant: CtaVariant, size: CtaSize, className?: string): string {
-  return [base, variantClasses[variant], sizeClasses[size], className].filter(Boolean).join(" ");
+	return [base, variantClasses[variant], sizeClasses[size], className].filter(Boolean).join(" ");
 }
 
 type CtaBaseProps = {
-  variant?: CtaVariant;
-  size?: CtaSize;
-  className?: string;
-  block?: boolean;
-  children: ReactNode;
+	variant?: CtaVariant;
+	size?: CtaSize;
+	className?: string;
+	block?: boolean;
+	children: ReactNode;
 };
 
 export type CtaLinkProps = CtaBaseProps & {
-  href: string;
-  external?: boolean;
+	href: string;
+	external?: boolean;
 };
 
 export function CtaLink({
-  href,
-  variant = "primary",
-  size = "default",
-  className,
-  block,
-  external,
-  children,
+	href,
+	variant = "primary",
+	size = "default",
+	className,
+	block,
+	external,
+	children,
 }: CtaLinkProps) {
-  return (
-    <a
-      href={href}
-      target={external ? "_blank" : undefined}
-      rel={external ? "noopener noreferrer" : undefined}
-      className={ctaClasses(
-        variant,
-        size,
-        `${block ? "justify-center w-full" : ""} ${className ?? ""}`,
-      )}
-    >
-      {children}
-      {external && <span className="sr-only"> (opens in a new tab)</span>}
-    </a>
-  );
+	return (
+		<a
+			href={href}
+			target={external ? "_blank" : undefined}
+			rel={external ? "noopener noreferrer" : undefined}
+			className={ctaClasses(
+				variant,
+				size,
+				`${block ? "w-full justify-center" : ""} ${className ?? ""}`,
+			)}
+		>
+			{children}
+			{external && <span className="sr-only"> (opens in a new tab)</span>}
+		</a>
+	);
 }
 
 export type CtaButtonProps = CtaBaseProps & {
-  type: "submit" | "button";
-  disabled?: boolean;
-  // Visual-disabled without removing the button from the tab order — native
-  // `disabled` on a focused element drops focus to <body> when applied,
-  // which loses keyboard/AT context mid-submit. Callers doing async work
-  // (e.g. a submit handler) should guard re-entrancy themselves and use this
-  // instead of `disabled`.
-  ariaDisabled?: boolean;
+	type: "submit" | "button";
+	disabled?: boolean;
+	// Visual-disabled without removing the button from the tab order — native
+	// `disabled` on a focused element drops focus to <body> when applied,
+	// which loses keyboard/AT context mid-submit. Callers doing async work
+	// (e.g. a submit handler) should guard re-entrancy themselves and use this
+	// instead of `disabled`.
+	ariaDisabled?: boolean;
 };
 
 export function CtaButton({
-  type,
-  variant = "primary",
-  size = "default",
-  className,
-  block,
-  disabled,
-  ariaDisabled,
-  children,
+	type,
+	variant = "primary",
+	size = "default",
+	className,
+	block,
+	disabled,
+	ariaDisabled,
+	children,
 }: CtaButtonProps) {
-  const visuallyDisabled = disabled || ariaDisabled;
-  return (
-    <button
-      type={type}
-      disabled={disabled}
-      aria-disabled={ariaDisabled || undefined}
-      aria-busy={ariaDisabled || undefined}
-      className={ctaClasses(
-        variant,
-        size,
-        `${block ? "justify-center w-full" : ""} ${className ?? ""} ${
-          visuallyDisabled ? "opacity-60 cursor-not-allowed" : ""
-        }`,
-      )}
-    >
-      {children}
-    </button>
-  );
+	const visuallyDisabled = disabled || ariaDisabled;
+	return (
+		<button
+			type={type}
+			disabled={disabled}
+			aria-disabled={ariaDisabled || undefined}
+			aria-busy={ariaDisabled || undefined}
+			className={ctaClasses(
+				variant,
+				size,
+				`${block ? "w-full justify-center" : ""} ${className ?? ""} ${
+					visuallyDisabled ? "cursor-not-allowed opacity-60" : ""
+				}`,
+			)}
+		>
+			{children}
+		</button>
+	);
 }

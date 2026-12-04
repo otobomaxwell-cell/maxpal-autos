@@ -11,27 +11,27 @@ import { StickyCallBar } from "@/components/StickyCallBar";
 import { WhyUs } from "@/components/WhyUs";
 
 export default function Home() {
-  return (
-    <>
-      <a
-        href="#main"
-        className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-60 focus:bg-brand focus:text-brand-ink focus:px-4 focus:py-2.5 focus:rounded-[3px] focus:font-display focus:font-bold focus:uppercase focus:tracking-wide"
-      >
-        Skip to main content
-      </a>
-      <SiteHeader />
-      <main id="main" tabIndex={-1} className="focus:outline-none">
-        <Hero />
-        <PriorityUrgency />
-        <Services />
-        <Reviews />
-        <AppointmentSection />
-        <WhyUs />
-        <LocationHours />
-        <FinalCta />
-      </main>
-      <Footer />
-      <StickyCallBar />
-    </>
-  );
+	return (
+		<>
+			<a
+				href="#main"
+				className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-60 focus:rounded-[3px] focus:bg-brand focus:px-4 focus:py-2.5 focus:font-display focus:font-bold focus:tracking-wide focus:text-brand-ink focus:uppercase"
+			>
+				Skip to main content
+			</a>
+			<SiteHeader />
+			<main id="main" tabIndex={-1} className="focus:outline-none">
+				<Hero />
+				<PriorityUrgency />
+				<Services />
+				<Reviews />
+				<AppointmentSection />
+				<WhyUs />
+				<LocationHours />
+				<FinalCta />
+			</main>
+			<Footer />
+			<StickyCallBar />
+		</>
+	);
 }

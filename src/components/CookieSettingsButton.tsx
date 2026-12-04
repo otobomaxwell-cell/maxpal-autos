@@ -3,13 +3,13 @@
 import * as CookieConsent from "vanilla-cookieconsent";
 
 export type CookieSettingsButtonProps = {
-  className?: string;
+	className?: string;
 };
 
 export function CookieSettingsButton({ className }: CookieSettingsButtonProps) {
-  return (
-    <button type="button" onClick={() => CookieConsent.showPreferences()} className={className}>
-      Cookie settings
-    </button>
-  );
+	return (
+		<button type="button" onClick={() => CookieConsent.showPreferences()} className={className}>
+			Cookie settings
+		</button>
+	);
 }
