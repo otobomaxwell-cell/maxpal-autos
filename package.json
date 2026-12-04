@@ -8,8 +8,8 @@
     "start": "next start",
     "lint": "eslint",
     "lint:fix": "eslint --fix",
-    "format": "prettier --write \"**/*.{js,jsx,ts,tsx,mjs}\"",
-    "format:check": "prettier --check \"**/*.{js,jsx,ts,tsx,mjs}\""
+    "format": "prettier --write \"**/*.{js,jsx,ts,tsx,mjs,css}\"",
+    "format:check": "prettier --check \"**/*.{js,jsx,ts,tsx,mjs,css}\""
   },
   "dependencies": {
     "@next/third-parties": "^16.5.0",
