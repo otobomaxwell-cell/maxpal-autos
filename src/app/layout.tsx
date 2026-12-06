@@ -22,6 +22,7 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
+	console.log("gtmId", gtmId);
 	return (
 		<html lang="en" className={`${oswald.variable} antialiased`}>
 			<body className="pb-16.5 font-sans sm:pb-0">
